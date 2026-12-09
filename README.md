@@ -1,14 +1,14 @@
 # Jun-paper-tracker
 
-> 마지막 데이터 변경: 2026-12-08 23:12 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
+> 마지막 데이터 변경: 2026-12-10 01:21 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|239|71|36 (15%)|
-|[Visual Localization](#visual-localization)|33|7|8 (24%)|
-|[SLAM](#slam)|89|20|17 (19%)|
-|[Keypoint Detection](#keypoint-detection)|19|4|6 (31%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|58|9|12 (20%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|247|63|37 (14%)|
+|[Visual Localization](#visual-localization)|33|5|8 (24%)|
+|[SLAM](#slam)|94|19|17 (18%)|
+|[Keypoint Detection](#keypoint-detection)|20|3|6 (30%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|60|10|13 (21%)|
 
 ## 3D Gaussian Splatting
 
@@ -16,6 +16,14 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-08|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender 외|[2612.13496](https://arxiv.org/abs/2612.13496)|[code](https://github.com/bf2harven/Sample-and-Fuse) [page](https://bf2harven.github.io/Sample-and-Fuse/)|
+|2026-12-08|**Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting**|Zijia Dai 외|[2612.12859](https://arxiv.org/abs/2612.12859)|-|
+|2026-12-08|**XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach**|Gottfried Hofmann 외|[2612.12850](https://arxiv.org/abs/2612.12850)|-|
+|2026-12-08|**GS-Filter: Neural Filtering for Anti-Aliased 3D Gaussian Splatting**|Dongwei Ye 외|[2612.12680](https://arxiv.org/abs/2612.12680)|-|
+|2026-12-08|**Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion**|Xihao Guo 외|[2612.12569](https://arxiv.org/abs/2612.12569)|-|
+|2026-12-08|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He 외|[2612.12538](https://arxiv.org/abs/2612.12538)|-|
+|2026-12-08|**Grassmannian Splatting 2: A Needle Tracker Based on $\Gr(2,4)$ Geometric Rendering**|Shantanu Dave 외|[2612.12248](https://arxiv.org/abs/2612.12248)|-|
+|2026-12-07|**AGT: Amodal 4D Reconstruction from Obstructed Driving Videos**|Bodong Bi 외|[2612.12136](https://arxiv.org/abs/2612.12136)|[page](https://agt4d.github.io/)|
 |2026-12-07|**Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy**|Van Bang Nguyen 외|[2612.11546](https://arxiv.org/abs/2612.11546)|[code](https://github.com/pairs-lab/colonGS)|
 |2026-12-07|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo 외|[2612.11498](https://arxiv.org/abs/2612.11498)|[page](https://humanoidworld.github.io/)|
 |2026-12-07|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu 외|[2612.11255](https://arxiv.org/abs/2612.11255)|[page](https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project)|
@@ -23,14 +31,6 @@
 |2026-12-07|**OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination**|Xuhang Chen 외|[2612.10940](https://arxiv.org/abs/2612.10940)|-|
 |2026-12-07|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Shu Chen 외|[2612.10864](https://arxiv.org/abs/2612.10864)|[code](https://github.com/XTU-PR-LAB/DMVA-GS)|
 |2026-12-07|**PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting**|Shu Chen 외|[2612.10824](https://arxiv.org/abs/2612.10824)|[code](https://github.com/XTU-PR-LAB/PMVSplat)|
-|2026-12-07|**SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting**|Yixiao Wang 외|[2612.10655](https://arxiv.org/abs/2612.10655)|[page](https://closesensor.github.io/SparCity/)|
-|2026-12-07|**RoadSplat: Feed-forward Road Surface Reconstruction with Meshgrid Gaussian**|Dahang Huang 외|[2612.10383](https://arxiv.org/abs/2612.10383)|[page](https://zackh2002.github.io/RoadSplat_HomePage/)|
-|2026-12-06|**3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting**|Seungtae Nam 외|[2612.09874](https://arxiv.org/abs/2612.09874)|[page](https://stnamjef.github.io/3DConsistencyTokens/)|
-|2026-12-06|**CityLoop: Sandbox for Tool-Grounded Urban Navigation**|Gang Yang 외|[2612.09755](https://arxiv.org/abs/2612.09755)|[code](https://github.com/lalayang123456-ctrl/cityloop)|
-|2026-12-06|**ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders**|Minh-Quan Viet Bui 외|[2612.09748](https://arxiv.org/abs/2612.09748)|-|
-|2026-12-06|**CryoSHARP: A Unified Gaussian Splatting Framework for Homogeneous and Heterogeneous Cryo-EM Reconstruction**|Dalal E. Aldossary 외|[2612.09739](https://arxiv.org/abs/2612.09739)|-|
-|2026-12-05|**OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling**|Jason Toskov 외|[2612.09231](https://arxiv.org/abs/2612.09231)|-|
-|2026-12-05|**SplatStamp: Multi-View Visible Watermarking for Feed-Forward 3D Gaussian Splatting**|Jiamin Yao 외|[2612.08949](https://arxiv.org/abs/2612.08949)|-|
 
 ## Visual Localization
 
@@ -60,6 +60,11 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-08|**AERIS-SLAM: Active-Emitter Robust Infrared Structural SLAM for Extreme Low-Light Scenes**|Nathan Shankar 외|[2612.13533](https://arxiv.org/abs/2612.13533)|-|
+|2026-12-08|**PokeVIO: 1-bit Deep Patch-based Fully Differentiable Visual-Inertial Odometry**|Kaijie Yin 외|[2612.12970](https://arxiv.org/abs/2612.12970)|-|
+|2026-12-08|**Journey Dataset: Connecting Scenes and Motion Along a 400km Walk**|Nedko Savov 외|[2612.12714](https://arxiv.org/abs/2612.12714)|-|
+|2026-12-07|**One-VIO: Intrinsics and Extrinsics Calibration-Free Learned Visual-Inertial Odometry for Any Lens**|Luca Di Giammarino 외|[2612.12068](https://arxiv.org/abs/2612.12068)|[page](https://rvp-group.github.io/one-vio/)|
+|2026-12-07|**The Lunar Underground eXplorer (LUX) Mission Concept**|Gilly Elor 외|[2612.11968](https://arxiv.org/abs/2612.11968)|-|
 |2026-12-07|**FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery**|Ti Wang 외|[2612.11369](https://arxiv.org/abs/2612.11369)|[code](https://github.com/AdaptiveMotorControlLab/FootAnchor) [page](https://adaptivemotorcontrollab.github.io/FootAnchor/)|
 |2026-12-07|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu 외|[2612.11255](https://arxiv.org/abs/2612.11255)|[page](https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project)|
 |2026-12-07|**TSDF Surface Verification in Stereo SLAM**|Artemii Mavlitov 외|[2612.11133](https://arxiv.org/abs/2612.11133)|-|
@@ -70,11 +75,6 @@
 |2026-12-03|**OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM**|Jinyuan Guo 외|[2612.06509](https://arxiv.org/abs/2612.06509)|[page](https://omnisvin.github.io/)|
 |2026-12-03|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi 외|[2612.06255](https://arxiv.org/abs/2612.06255)|-|
 |2026-12-03|**SLAM3R-V2: Globally Consistent Dense SLAM from Monocular RGB Videos**|Yuzheng Liu 외|[2612.05911](https://arxiv.org/abs/2612.05911)|[code](https://github.com/PKU-VCL-3DV/SLAM3R-V2)|
-|2026-12-03|**UC-SLAM: A Multimodal SLAM Framework Integrating 4-D Millimeter-Wave Radar and LiDAR for Adverse Weather and Complex Road Conditions**|Weisheng Gong 외|[2612.05393](https://arxiv.org/abs/2612.05393)|-|
-|2026-12-03|**CoKIO: Command-Conditioned Kinematic-Inertial Odometry with Visual Fusion for Quadruped Robots**|Yang Ren 외|[2612.04854](https://arxiv.org/abs/2612.04854)|-|
-|2026-12-02|**WildFlow: Monocular Dynamic SLAM via Online Flow Residual Learning**|Namtae Kim 외|[2612.03881](https://arxiv.org/abs/2612.03881)|[page](https://knt0613pow.github.io/WildFlow)|
-|2026-12-02|**GyroViBA: Gyroscope-Guided Correspondence and Differentiable Bundle Adjustment for Visual Odometry**|Yuqing Wang 외|[2612.03749](https://arxiv.org/abs/2612.03749)|-|
-|2026-12-01|**RACE: Real-Time Adaptive Camera Calibration via Control Theory**|Hemant Kumar 외|[2612.02807](https://arxiv.org/abs/2612.02807)|-|
 
 ## Keypoint Detection
 
@@ -82,6 +82,7 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-08|**CLORB: Augmenting ORB with Self-Generated Global Context**|Masaki Satoh|[2612.12536](https://arxiv.org/abs/2612.12536)|-|
 |2026-12-03|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He 외|[2612.05684](https://arxiv.org/abs/2612.05684)|-|
 |2026-12-02|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu 외|[2612.03910](https://arxiv.org/abs/2612.03910)|-|
 |2026-12-01|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin 외|[2612.01161](https://arxiv.org/abs/2612.01161)|-|
@@ -96,7 +97,6 @@
 |2026-11-18|**LightSEAD: Lightweight SE(3)-Aware Keypoint Detector through Selective Knowledge Distillation**|Mayowa Adebambo 외|[2611.23661](https://arxiv.org/abs/2611.23661)|-|
 |2026-11-13|**ALoMa: Affine Correspondences Beyond Patches**|David Nordström 외|[2611.18170](https://arxiv.org/abs/2611.18170)|[code](https://github.com/davnords/loma)|
 |2026-11-06|**DAC-MACE: Context-Conditioned Expert Routing for Compact Scene Coordinate Regression in Camera Relocalization**|Dingying Fan 외|[2611.10263](https://arxiv.org/abs/2611.10263)|-|
-|2026-11-06|**OfficeTwin: Realizing 3D Reconstruction of Redundant Scenes through Partial Viewpoint Perception**|Quanyun Wu 외|[2611.10241](https://arxiv.org/abs/2611.10241)|-|
 
 ## Image Motion Target Tracking
 
@@ -104,6 +104,8 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-08|**WildTrack3D: Metric 3D Tracking in the Wild**|Weikai Huang 외|[2612.12963](https://arxiv.org/abs/2612.12963)|[code](https://github.com/weikaih04/wildtrack3d) [page](https://weikaih04.github.io/wildtrack3d/)|
+|2026-12-08|**Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars**|Honglin He 외|[2612.12224](https://arxiv.org/abs/2612.12224)|-|
 |2026-12-06|**Response-Guided Content Takeover for Multimodal Object Tracking under Abrupt Illumination Degradation**|Yanze Wang 외|[2612.09727](https://arxiv.org/abs/2612.09727)|[code](https://github.com/wangyanze123456/rdtnew)|
 |2026-12-05|**ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation**|Huan Liu 외|[2612.08651](https://arxiv.org/abs/2612.08651)|-|
 |2026-12-04|**A frame-event multimodal sensor-fusion approach for low-latency detection and tracking**|Eric Yeu-Jer Lee 외|[2612.08334](https://arxiv.org/abs/2612.08334)|-|
@@ -117,8 +119,6 @@
 |2026-11-30|**Diffeomorphic Motion Priors For Robust Cell Tracking in Dense, Non-Linear Migration Regimes: A Kalman-LDDMM framework**|Bishal Neupane 외|[2611.40878](https://arxiv.org/abs/2611.40878)|-|
 |2026-11-30|**KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**|Mo Song 외|[2611.40827](https://arxiv.org/abs/2611.40827)|-|
 |2026-11-30|**Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction**|Longjun Luo 외|[2611.40544](https://arxiv.org/abs/2611.40544)|-|
-|2026-11-30|**SD-Track: Sparse-to-Dense Amodal Fusion for Question-Guided Tracking**|Minseon Park 외|[2611.40386](https://arxiv.org/abs/2611.40386)|[code](https://github.com/BananaBats/2026-ECCV-Grounded-VQA)|
-|2026-11-30|**ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing**|Minjung Shin 외|[2611.40295](https://arxiv.org/abs/2611.40295)|[page](https://minjung-s.github.io/thinkerbell)|
 
 ---
 
