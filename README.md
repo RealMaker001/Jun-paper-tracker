@@ -1,14 +1,14 @@
 # Jun-paper-tracker
 
-> 마지막 데이터 변경: 2026-12-12 04:18 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
+> 마지막 데이터 변경: 2026-12-13 02:58 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|266|54|46 (17%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|266|45|47 (17%)|
 |[Visual Localization](#visual-localization)|35|4|10 (28%)|
-|[SLAM](#slam)|101|19|20 (19%)|
+|[SLAM](#slam)|101|18|20 (19%)|
 |[Keypoint Detection](#keypoint-detection)|21|2|8 (38%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|64|12|17 (26%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|64|8|17 (26%)|
 
 ## 3D Gaussian Splatting
 
