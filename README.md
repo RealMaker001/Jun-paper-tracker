@@ -1,14 +1,14 @@
 # Jun-paper-tracker
 
-> 마지막 데이터 변경: 2026-12-13 02:58 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
+> 마지막 데이터 변경: 2026-12-15 04:01 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|266|40|47 (17%)|
-|[Visual Localization](#visual-localization)|35|4|10 (28%)|
-|[SLAM](#slam)|101|17|20 (19%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|272|42|47 (17%)|
+|[Visual Localization](#visual-localization)|36|3|10 (27%)|
+|[SLAM](#slam)|101|16|20 (19%)|
 |[Keypoint Detection](#keypoint-detection)|21|2|8 (38%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|64|7|17 (26%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|64|6|17 (26%)|
 
 ## 3D Gaussian Splatting
 
@@ -16,6 +16,12 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-11|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng 외|[2612.18550](https://arxiv.org/abs/2612.18550)|-|
+|2026-12-11|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Fengyi Chen 외|[2612.18343](https://arxiv.org/abs/2612.18343)|[page](https://mlpchenxl.github.io/risc-3d/)|
+|2026-12-11|**Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting**|Kaimin Liao 외|[2612.18122](https://arxiv.org/abs/2612.18122)|-|
+|2026-12-11|**3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction**|Janghyun Kim 외|[2612.18033](https://arxiv.org/abs/2612.18033)|[page](https://janghyun41.github.io/3D-GIFs)|
+|2026-12-11|**RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation**|Tung Phan-Minh 외|[2612.17894](https://arxiv.org/abs/2612.17894)|-|
+|2026-12-11|**Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting**|Mahmoud Chick Zaouali 외|[2612.17828](https://arxiv.org/abs/2612.17828)|-|
 |2026-12-10|**Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval**|Honggyu An 외|[2612.17335](https://arxiv.org/abs/2612.17335)|[code](https://github.com/cvlab-kaist/ReMemSplat) [page](https://cvlab-kaist.github.io/ReMemSplat/)|
 |2026-12-10|**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**|Junwei He 외|[2612.17181](https://arxiv.org/abs/2612.17181)|[code](https://github.com/Halley-Lab/Awesome-3D-Coding) [page](https://halley-lab.github.io/3d-coding)|
 |2026-12-10|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis 외|[2612.16999](https://arxiv.org/abs/2612.16999)|-|
@@ -25,12 +31,6 @@
 |2026-12-10|**Lifting 2D Stylizers to 3D: Plug-and-Play Style Transfer for Gaussian Splatting**|Peiqi Wang 외|[2612.16687](https://arxiv.org/abs/2612.16687)|-|
 |2026-12-10|**LEO-Gaussian: Structure-First Lagrangian-Eulerian Radiative Gaussian Splatting for Continuous-Time Tomographic Reconstruction**|Kaiyu Guo 외|[2612.16541](https://arxiv.org/abs/2612.16541)|[code](https://github.com/loveberryc/LEO-Gaussian)|
 |2026-12-10|**WorldWithin: Native 3D Scene Generation in World Space with Video Diffusion Priors**|Zeyi Zheng 외|[2612.16406](https://arxiv.org/abs/2612.16406)|[page](https://lynne2k.github.io/WorldWithin/)|
-|2026-12-10|**Splat2View: Learning Viewpoint Utility Fields for 3D Gaussian Splatting**|Kyumin Kim 외|[2612.16209](https://arxiv.org/abs/2612.16209)|-|
-|2026-12-09|**UDH: Uncertainty-driven Depth Hypotheses for Sparse-View Gaussian Splatting**|Harish N Sathishchandra 외|[2612.15805](https://arxiv.org/abs/2612.15805)|-|
-|2026-12-09|**Conformal Uncertainty Calibration for 3D Gaussian Splatting**|Melis Ocal 외|[2612.15426](https://arxiv.org/abs/2612.15426)|[code](https://github.com/basakmelisocal/conformal-3dgs)|
-|2026-12-09|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li 외|[2612.15166](https://arxiv.org/abs/2612.15166)|[page](https://unique1i.github.io/Chord/)|
-|2026-12-09|**DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting**|Valerio Spagnoli 외|[2612.14840](https://arxiv.org/abs/2612.14840)|[page](https://rvp-group.github.io/duo-detailing-unknown-objects/)|
-|2026-12-09|**PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation**|Zuan Gu 외|[2612.14645](https://arxiv.org/abs/2612.14645)|[code](https://github.com/GzaIcebreak/PIGS)|
 
 ## Visual Localization
 
@@ -38,6 +38,7 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-11|**Uncertainty-Guided Path Planning for Robust Underwater Localization**|Zibin Lin 외|[2612.18633](https://arxiv.org/abs/2612.18633)|-|
 |2026-12-09|**GDGC: Improving Multi-Scene Absolute Pose Regression via Gaussian-Guided Dynamic Graph Construction**|Yue Wang 외|[2612.14939](https://arxiv.org/abs/2612.14939)|-|
 |2026-12-09|**SEAL: A Single-Event Architecture for In-Sensor Visual Localization**|Ryan Hou 외|[2612.14425](https://arxiv.org/abs/2612.14425)|[code](https://github.com/Mad-PCLs/SEAL)|
 |2026-12-06|**CatchAnything: Fast Tracking Meets Sparse Memory-Guided MLLM Grounding for Vision-Language Tracking**|Jiawen Wen 외|[2612.09833](https://arxiv.org/abs/2612.09833)|-|
@@ -52,7 +53,6 @@
 |2026-11-29|**Convergence of Hybrid Visual Servoing as a Gradient Flow: Weight Thresholds and Certified Regions of Attraction**|A. H. Abdul Hafez|[2611.39273](https://arxiv.org/abs/2611.39273)|-|
 |2026-11-28|**DescOver: Descriptor Overlap Leaks the Image**|Simona Kocour 외|[2611.39084](https://arxiv.org/abs/2611.39084)|-|
 |2026-11-27|**Knowing When You Do Not Know: Sequential Map-Anchored Visual Localization for GNSS-Denied UAV Flight**|Yusuf Günel|[2612.00042](https://arxiv.org/abs/2612.00042)|[code](https://github.com/YusufGUNEL/GeoAnchor)|
-|2026-11-27|**Learning Geometry-Aware Spatio-Temporal Representations for Depth-Enhanced Visual Relocalization**|Deben Lu 외|[2611.38215](https://arxiv.org/abs/2611.38215)|-|
 
 ## SLAM
 
