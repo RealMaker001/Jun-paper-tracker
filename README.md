@@ -1,14 +1,14 @@
 # Jun-paper-tracker
 
-> 마지막 데이터 변경: 2026-12-17 18:35 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
+> 마지막 데이터 변경: 2026-12-18 18:23 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|300|44|52 (17%)|
-|[Visual Localization](#visual-localization)|40|5|10 (25%)|
-|[SLAM](#slam)|117|18|21 (17%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|306|40|52 (16%)|
+|[Visual Localization](#visual-localization)|42|7|11 (26%)|
+|[SLAM](#slam)|119|18|21 (17%)|
 |[Keypoint Detection](#keypoint-detection)|22|1|9 (40%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|78|15|19 (24%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|79|14|19 (24%)|
 
 ## 3D Gaussian Splatting
 
@@ -16,6 +16,12 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-17|**Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling**|Pingping Cai 외|[2612.29009](https://arxiv.org/abs/2612.29009)|-|
+|2026-12-17|**Graft: Scaling Gaussian Splatting Training through Gradient Factorization**|Sungju Kim 외|[2612.28181](https://arxiv.org/abs/2612.28181)|-|
+|2026-12-17|**Pantin: Predicting 3D Articulations From Continuous Representations**|Louis Martinez 외|[2612.27679](https://arxiv.org/abs/2612.27679)|[page](https://lmartinez2001.github.io/pantin/)|
+|2026-12-16|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee 외|[2612.27441](https://arxiv.org/abs/2612.27441)|-|
+|2026-12-16|**Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression**|Dae Yeol Lee 외|[2612.27421](https://arxiv.org/abs/2612.27421)|-|
+|2026-12-16|**MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds**|Qi Zhu 외|[2612.27264](https://arxiv.org/abs/2612.27264)|-|
 |2026-12-16|**GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging**|Utkarsh Verma 외|[2612.27041](https://arxiv.org/abs/2612.27041)|-|
 |2026-12-16|**Ω-GS: Learned Directional Culling for 3D Gaussian Splatting**|Ziqi Li 외|[2612.26984](https://arxiv.org/abs/2612.26984)|-|
 |2026-12-16|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang 외|[2612.26485](https://arxiv.org/abs/2612.26485)|-|
@@ -25,12 +31,6 @@
 |2026-12-15|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle**|Yuanbiao Cao 외|[2612.24753](https://arxiv.org/abs/2612.24753)|-|
 |2026-12-15|**RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation**|Shiyuan Yang 외|[2612.24555](https://arxiv.org/abs/2612.24555)|-|
 |2026-12-15|**NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation**|Mariia Gladkova 외|[2612.24126](https://arxiv.org/abs/2612.24126)|-|
-|2026-12-15|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan 외|[2612.24039](https://arxiv.org/abs/2612.24039)|-|
-|2026-12-15|**LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction**|Lin Chen 외|[2612.23870](https://arxiv.org/abs/2612.23870)|-|
-|2026-12-15|**PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views**|Yibin Zhao 외|[2612.23577](https://arxiv.org/abs/2612.23577)|-|
-|2026-12-14|**TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding**|Birendra Kathariya 외|[2612.23454](https://arxiv.org/abs/2612.23454)|-|
-|2026-12-14|**Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression**|Birendra Kathariya 외|[2612.23390](https://arxiv.org/abs/2612.23390)|-|
-|2026-12-14|**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**|Khiem Vuong 외|[2612.22924](https://arxiv.org/abs/2612.22924)|[page](https://facebookresearch.github.io/surround/)|
 
 ## Visual Localization
 
@@ -38,6 +38,8 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-17|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo 외|[2612.28172](https://arxiv.org/abs/2612.28172)|[code](https://github.com/ZhongyaoTuo/CrossViewReasoner)|
+|2026-12-17|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou 외|[2612.28099](https://arxiv.org/abs/2612.28099)|-|
 |2026-12-16|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus 외|[2612.26890](https://arxiv.org/abs/2612.26890)|-|
 |2026-12-15|**Searching Places in Historical Photo Archives by Fusing Complementary Visual Features**|Ratan Sebastian 외|[2612.23898](https://arxiv.org/abs/2612.23898)|-|
 |2026-12-12|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen 외|[2612.19983](https://arxiv.org/abs/2612.19983)|-|
@@ -51,8 +53,6 @@
 |2026-12-03|**Learning Spatial Representations with Distance Fields for Diffusion-Based Local Navigation**|Eunjin Son 외|[2612.04982](https://arxiv.org/abs/2612.04982)|-|
 |2026-12-02|**OrthoSLAM: Aerial Localization and Mapping without a Surface Model**|Oussema Dhaouadi 외|[2612.04261](https://arxiv.org/abs/2612.04261)|[code](https://github.com/tum-vision/OrthoSLAM) [page](https://tum-vision.github.io/OrthoSLAM/)|
 |2026-12-01|**Epistemically Gated Chrono-Topological Visual Memory for Physical-World Multimodal Reasoning**|Zhenyu Li 외|[2612.01396](https://arxiv.org/abs/2612.01396)|-|
-|2026-12-01|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh 외|[2612.01170](https://arxiv.org/abs/2612.01170)|-|
-|2026-11-30|**Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li 외|[2611.41846](https://arxiv.org/abs/2611.41846)|-|
 
 ## SLAM
 
@@ -60,6 +60,8 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-17|**MoM: Metric World Mapping on Maps**|Hengyi Wang 외|[2612.28885](https://arxiv.org/abs/2612.28885)|[page](https://nianticspatial.github.io/mom)|
+|2026-12-17|**EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild**|Jiahao Ai 외|[2612.28282](https://arxiv.org/abs/2612.28282)|-|
 |2026-12-16|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel|[2612.26667](https://arxiv.org/abs/2612.26667)|[code](https://github.com/Cosys-Lab/SpokeSLAM)|
 |2026-12-16|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue 외|[2612.25705](https://arxiv.org/abs/2612.25705)|-|
 |2026-12-16|**MITE: Mutual Information Tracking with Event Cameras**|David Dirnfeld 외|[2612.25667](https://arxiv.org/abs/2612.25667)|-|
@@ -73,8 +75,6 @@
 |2026-12-12|**AnyGSLoc: Primitive-Decoupled Visual Localization from Prebuilt Gaussian Scenes**|Qiyuan Shen 외|[2612.19983](https://arxiv.org/abs/2612.19983)|-|
 |2026-12-11|**Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines**|Vlad-Petru Nitu 외|[2612.19468](https://arxiv.org/abs/2612.19468)|-|
 |2026-12-11|**TokCap: All-in-Tokens Real-Time World-Grounded Video Motion Capture**|Jun Dong 외|[2612.19271](https://arxiv.org/abs/2612.19271)|-|
-|2026-12-11|**Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing**|Rodrigo Da-Silva-Gomez 외|[2612.19001](https://arxiv.org/abs/2612.19001)|-|
-|2026-12-11|**Dash3R: Learning and Evaluating In-the-wild Dashcam Odometry**|Pujith Kachana 외|[2612.18840](https://arxiv.org/abs/2612.18840)|-|
 
 ## Keypoint Detection
 
@@ -104,6 +104,7 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-17|**Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL**|Hui Li 외|[2612.28916](https://arxiv.org/abs/2612.28916)|-|
 |2026-12-16|**Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR**|Artem Siryk 외|[2612.27072](https://arxiv.org/abs/2612.27072)|-|
 |2026-12-16|**StreamRUA: Full-Duplex Streaming Robot-Use Agents**|Lin Yao 외|[2612.26902](https://arxiv.org/abs/2612.26902)|-|
 |2026-12-16|**FlexTrack: Adaptive Frame Rate Control for Efficient Multi-Object Tracking on Edge Devices**|Xujiang Tang 외|[2612.26504](https://arxiv.org/abs/2612.26504)|-|
@@ -118,7 +119,6 @@
 |2026-12-11|**Transforming Commodity IP Cameras into Smart Biometric Vision Nodes: A Production Hybrid Edge-Cloud Architecture for Real-Time Face Recognition**|Naqcho Ali Mehdi 외|[2612.18253](https://arxiv.org/abs/2612.18253)|-|
 |2026-12-11|**RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality**|Zhanhong Huang 외|[2612.17794](https://arxiv.org/abs/2612.17794)|-|
 |2026-12-10|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan 외|[2612.17336](https://arxiv.org/abs/2612.17336)|[code](https://github.com/cdfan0627/Agentic-Video-Motion-Editing) [page](https://agentic-video-motion-editing.github.io/)|
-|2026-12-10|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Jiaju Yin 외|[2612.16866](https://arxiv.org/abs/2612.16866)|[page](https://reveal-inhand.github.io/)|
 
 ---
 
