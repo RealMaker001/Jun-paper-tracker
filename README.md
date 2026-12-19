@@ -4,11 +4,11 @@
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|306|40|52 (16%)|
-|[Visual Localization](#visual-localization)|42|7|11 (26%)|
-|[SLAM](#slam)|119|18|21 (17%)|
-|[Keypoint Detection](#keypoint-detection)|22|1|9 (40%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|79|14|19 (24%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|306|34|52 (16%)|
+|[Visual Localization](#visual-localization)|42|6|11 (26%)|
+|[SLAM](#slam)|119|13|21 (17%)|
+|[Keypoint Detection](#keypoint-detection)|22|0|9 (40%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|79|12|19 (24%)|
 
 ## 3D Gaussian Splatting
 
