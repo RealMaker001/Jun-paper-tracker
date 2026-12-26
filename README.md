@@ -1,14 +1,14 @@
 # Jun-paper-tracker
 
-> 마지막 데이터 변경: 2026-12-25 19:10 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
+> 마지막 데이터 변경: 2026-12-26 18:41 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|363|55|63 (17%)|
-|[Visual Localization](#visual-localization)|48|6|13 (27%)|
-|[SLAM](#slam)|138|18|23 (16%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|363|50|64 (17%)|
+|[Visual Localization](#visual-localization)|48|5|13 (27%)|
+|[SLAM](#slam)|138|17|23 (16%)|
 |[Keypoint Detection](#keypoint-detection)|25|3|9 (36%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|96|17|19 (19%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|96|15|19 (19%)|
 
 ## 3D Gaussian Splatting
 
@@ -25,7 +25,7 @@
 |2026-12-24|**Compact and Unified Feed-Forward 4D Gaussian Splatting**|Minseo Lee 외|[2612.40687](https://arxiv.org/abs/2612.40687)|-|
 |2026-12-24|**Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes**|Jianyu Wang 외|[2612.40339](https://arxiv.org/abs/2612.40339)|-|
 |2026-12-23|**SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction**|Changbai Li 외|[2612.39900](https://arxiv.org/abs/2612.39900)|-|
-|2026-12-23|**WorldVerse: Any Views To Compose, One World To Traverse**|Yuxue Yang 외|[2612.39578](https://arxiv.org/abs/2612.39578)|[page](https://world-verse.github.io)|
+|2026-12-23|**WorldVerse: Any Views To Compose, One World To Traverse**|Yuxue Yang 외|[2612.39578](https://arxiv.org/abs/2612.39578)|[code](https://github.com/YuxueYang1204/WorldVerse) [page](https://world-verse.github.io)|
 |2026-12-23|**EViL: Tomographic Error-Volume-in-the-Loop Densification for 3DGS**|Florian Hahlbohm 외|[2612.39566](https://arxiv.org/abs/2612.39566)|[page](https://fhahlbohm.github.io/evil)|
 |2026-12-23|**S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes**|Kang Du 외|[2612.39461](https://arxiv.org/abs/2612.39461)|-|
 |2026-12-23|**GoForward: Geometry- and Observation-Grounded Feed-Forward 4D Gaussian Reconstruction for Autonomous Driving**|Rui Yang 외|[2612.38685](https://arxiv.org/abs/2612.38685)|-|
