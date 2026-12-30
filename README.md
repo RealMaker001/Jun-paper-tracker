@@ -1,14 +1,14 @@
 # Jun-paper-tracker
 
-> 마지막 데이터 변경: 2026-12-29 19:43 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
+> 마지막 데이터 변경: 2026-12-30 19:31 (UTC+9) · arXiv 최신 논문을 매일 자동 수집합니다.
 
 |주제|전체|최근 7일|코드 공개|
 |---|---:|---:|---:|
-|[3D Gaussian Splatting](#3d-gaussian-splatting)|383|47|66 (17%)|
-|[Visual Localization](#visual-localization)|53|8|13 (24%)|
-|[SLAM](#slam)|145|16|23 (15%)|
-|[Keypoint Detection](#keypoint-detection)|27|4|10 (37%)|
-|[Image Motion Target Tracking](#image-motion-target-tracking)|104|15|21 (20%)|
+|[3D Gaussian Splatting](#3d-gaussian-splatting)|385|39|67 (17%)|
+|[Visual Localization](#visual-localization)|53|6|13 (24%)|
+|[SLAM](#slam)|149|17|24 (16%)|
+|[Keypoint Detection](#keypoint-detection)|27|2|10 (37%)|
+|[Image Motion Target Tracking](#image-motion-target-tracking)|106|16|23 (21%)|
 
 ## 3D Gaussian Splatting
 
@@ -16,6 +16,8 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-29|**Vernier3D: Beyond Human-Centric 3D Segmentation Toward Agent-Centric 3D Metrology**|Wentao Sun 외|[2612.45964](https://arxiv.org/abs/2612.45964)|-|
+|2026-12-29|**SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing**|Zhenzhong Cao 외|[2612.45777](https://arxiv.org/abs/2612.45777)|[code](https://github.com/zhenzhongcao/SurfInst-GS)|
 |2026-12-28|**VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos**|Vinayak Gupta 외|[2612.45341](https://arxiv.org/abs/2612.45341)|-|
 |2026-12-28|**Subsecond Structure from Motion: From Photos to Trained Gaussians in About One Second**|Hao Xuan Zhang 외|[2612.45186](https://arxiv.org/abs/2612.45186)|[code](https://github.com/harryzhangzhx/FlashSfM)|
 |2026-12-28|**SPARSE: Training-Free Splat Pruning And Merging with Ray and Spatial Error Bounds**|Luis Denninger 외|[2612.45159](https://arxiv.org/abs/2612.45159)|[page](https://ldenninger.github.io/sparse-gs/)|
@@ -29,8 +31,6 @@
 |2026-12-26|**Hybrid Mesh and Gaussian Representations for Efficient Rendering of Radiance Fields**|Victor Rong 외|[2612.42598](https://arxiv.org/abs/2612.42598)|-|
 |2026-12-25|**AeroGround: Language Grounding in Large-Scale Aerial Gaussian Scenes**|Yuxiang Zhong 외|[2612.42302](https://arxiv.org/abs/2612.42302)|-|
 |2026-12-25|**AGE: Agentic Gaussian Editing in 3D Scenarios**|Hao Qin 외|[2612.42191](https://arxiv.org/abs/2612.42191)|-|
-|2026-12-25|**Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting**|Joan Bernaus Casadesús 외|[2612.42018](https://arxiv.org/abs/2612.42018)|-|
-|2026-12-25|**ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting**|Xu Wang 외|[2612.41929](https://arxiv.org/abs/2612.41929)|[code](https://github.com/CCSunrain/ACGaussian)|
 
 ## Visual Localization
 
@@ -60,6 +60,10 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-29|**Event-based Optical Flow Using Spatio-temporal Registration**|Zhichao Li 외|[2612.46195](https://arxiv.org/abs/2612.46195)|-|
+|2026-12-29|**Separating Look-Alike Places and Aligning Revisits in Feed-Forward 3D Reconstruction**|Yi Huang 외|[2612.46116](https://arxiv.org/abs/2612.46116)|-|
+|2026-12-29|**OSM-VSLAM: A General OpenStreetMap-Aided Framework for On-Road Stereo Visual SLAM**|Lingtong Zhong 외|[2612.46086](https://arxiv.org/abs/2612.46086)|-|
+|2026-12-29|**SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing**|Zhenzhong Cao 외|[2612.45777](https://arxiv.org/abs/2612.45777)|[code](https://github.com/zhenzhongcao/SurfInst-GS)|
 |2026-12-28|**CRISP-SLAM: Calibration-Free Rotation-Consistent Feed-Forward-Guided Monocular SLAM for Kilometer-Scale Driving**|Guoqing Chen 외|[2612.44390](https://arxiv.org/abs/2612.44390)|-|
 |2026-12-28|**EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid**|Junhang Wei 외|[2612.44148](https://arxiv.org/abs/2612.44148)|-|
 |2026-12-27|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan 외|[2612.43588](https://arxiv.org/abs/2612.43588)|[page](https://willlan.github.io/PanoGS-SLAM/)|
@@ -71,10 +75,6 @@
 |2026-12-24|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou 외|[2612.41073](https://arxiv.org/abs/2612.41073)|-|
 |2026-12-24|**Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions**|Junsung Park 외|[2612.40520](https://arxiv.org/abs/2612.40520)|[page](https://semi-supervised-idm.github.io/)|
 |2026-12-24|**NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements**|Aniket Gupta 외|[2612.40204](https://arxiv.org/abs/2612.40204)|[page](https://neufieldrobotics.github.io/NeuROAM/)|
-|2026-12-23|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu 외|[2612.40092](https://arxiv.org/abs/2612.40092)|-|
-|2026-12-23|**Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment**|Seung-Woo Ko 외|[2612.39240](https://arxiv.org/abs/2612.39240)|-|
-|2026-12-22|**Splataverse: A Large Scale Dataset for Gaussian Splats of Objects, Articulations, and Cities**|Maximum Wilder-Smith 외|[2612.43189](https://arxiv.org/abs/2612.43189)|-|
-|2026-12-22|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu 외|[2612.36778](https://arxiv.org/abs/2612.36778)|[page](https://spacetime-vision-robotics-laboratory.github.io/navigate-on-the-fly/)|
 
 ## Keypoint Detection
 
@@ -104,10 +104,12 @@
 
 |제출일|제목|저자|arXiv|코드|
 |---|---|---|---|---|
+|2026-12-29|**V2W: Vision-Guided Precision Dexterous Manipulation via Weight-Space Programming**|Haochen Liu 외|[2612.46069](https://arxiv.org/abs/2612.46069)|-|
+|2026-12-29|**God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels**|Dae Hyeon Choe 외|[2612.45971](https://arxiv.org/abs/2612.45971)|[code](https://github.com/dablro12/GodHand)|
 |2026-12-28|**WanDrive: Factorized Conditioning for Multi-View Driving Video Generation**|Zihang Li 외|[2612.44723](https://arxiv.org/abs/2612.44723)|-|
 |2026-12-28|**WeTracker: Online Contrastive Feature Adaptation and Probabilistic Association for Inner River Multi-Target Marine Radar Tracking**|Yi Zhou 외|[2612.44608](https://arxiv.org/abs/2612.44608)|-|
 |2026-12-28|**Unaligned RGBT UAV-Anti-UAV Tracking: A Benchmark**|Chunhui Zhang 외|[2612.44408](https://arxiv.org/abs/2612.44408)|[code](https://github.com/983632847/Awesome-Multimodal-Object-Tracking)|
-|2026-12-27|**One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering**|Yuzhuo Chen 외|[2612.43752](https://arxiv.org/abs/2612.43752)|[page](https://suchenl.github.io/ManyWorlds/)|
+|2026-12-27|**One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering**|Yuzhuo Chen 외|[2612.43752](https://arxiv.org/abs/2612.43752)|[code](https://github.com/Suchenl/ManyWorlds) [page](https://suchenl.github.io/ManyWorlds/)|
 |2026-12-26|**Infrared Small Target Tracking under Arbitrary One-to-Many Separation**|Fei Feng 외|[2612.42811](https://arxiv.org/abs/2612.42811)|[code](https://github.com/feifeng3989/SepTracker)|
 |2026-12-26|**Actuator Digital Twins for High-Speed Robot Trajectory Optimization**|Qingyun Chen|[2612.42644](https://arxiv.org/abs/2612.42644)|-|
 |2026-12-25|**UrbanMOT: A Multi-Object Tracking Benchmark in Severely Occluded Multi-Class Environments**|Aulia Rahman 외|[2612.42075](https://arxiv.org/abs/2612.42075)|-|
@@ -117,8 +119,6 @@
 |2026-12-24|**UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking**|Jianan Zhang 외|[2612.40159](https://arxiv.org/abs/2612.40159)|[page](https://zjnhfut.github.io/unitwm/)|
 |2026-12-23|**Temporal Prediction and Perception-Guided Compression of Roadside LiDAR Features for Cooperative 3D Detection and Tracking**|Zhenwei Yang 외|[2612.39400](https://arxiv.org/abs/2612.39400)|-|
 |2026-12-23|**QIRTrack: Quality-Identity Routing for Single Object Tracking**|Yuanxi Dong 외|[2612.38290](https://arxiv.org/abs/2612.38290)|[page](https://freeneydong.github.io/QIRTrack/)|
-|2026-12-23|**STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking**|Rui Yao 외|[2612.38222](https://arxiv.org/abs/2612.38222)|-|
-|2026-12-22|**LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking**|Yuan Tang 외|[2612.37273](https://arxiv.org/abs/2612.37273)|-|
 
 ---
 
